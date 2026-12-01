@@ -1,0 +1,29 @@
+# DevEco Studio / hvigor
+/.idea/
+/.hvigor/
+/.preview/
+/node_modules/
+/oh_modules/
+**/oh_modules/
+**/build/
+/build/
+/local.properties
+**/.test/
+*.log
+
+# Signing material and build outputs: never commit these
+*.p12
+*.cer
+*.csr
+*.p7b
+*.hap
+*.hsp
+sign/
+
+# Dictionaries you build yourself (see BUILD.md): not part of the repository, because the source data has mixed licenses
+entry/src/main/resources/rawfile/dict_*.tdb
+
+# Downloaded data for the dictionary build
+/hype-data/
+.DS_Store
+Thumbs.db
