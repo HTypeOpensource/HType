@@ -1,0 +1,10 @@
+{
+  "app": {
+    "bundleName": "de.privat.tasta",
+    "vendor": "privat",
+    "versionCode": 1000075,
+    "versionName": "1.0.75",
+    "icon": "$media:layered_image",
+    "label": "$string:app_name"
+  }
+}

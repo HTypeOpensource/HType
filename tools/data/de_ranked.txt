@@ -1,0 +1,74 @@
+# PLATZHALTERDATEN – von Hand zusammengestellt, keine echte Korpusstatistik.
+# Die Reihenfolge entspricht grob der Häufigkeit; die Zahlen werden daraus nach Zipf berechnet.
+# Für echte Daten siehe tools/README.md (Leipzig Corpora Collection, CC BY).
+ich und die der das nicht ist du es ein sie in wir zu er den mit was auch auf aber dann wie so doch ja nein
+für von im dem sich eine an hat habe haben hast war wird wenn noch nur mal schon oder als bei um aus nach
+mir mich dir dich uns euch ihr ihm ihn ihnen mein meine meinen meiner dein deine dein sein seine ihre unser
+bin bist sind seid waren wäre würde kann kannst können könnte muss musst müssen soll sollen will willst wollen
+darf dürfen möchte möchten gibt geht gehe gehen komme kommt kommen mache macht machen machst sagen sagt sagte
+heute morgen gestern jetzt gleich später bald immer nie oft manchmal wieder noch schon erst gerade eigentlich
+hier da dort wo wer wann warum wieso wohin woher welche welcher welches wieviel
+sehr viel viele wenig mehr weniger ganz alle alles etwas nichts nur auch sogar vielleicht leider gerne gern
+gut besser beste schlecht schön neu neue alt groß klein lang kurz richtig falsch wichtig möglich einfach
+gute guten gutes guter gutem schöne schönen schönes schöner neue neuen neues neuer neuem große großen großes großer
+kleine kleinen kleines kleiner alte alten altes alter lange langen langes kurze kurzen beste besten besser
+danke bitte hallo tschüss ciao hey hi ok okay genau stimmt klar super toll prima
+Danke Bitte Hallo Gruß Grüße Entschuldigung Glückwunsch Willkommen
+Guten Tag Abend Morgen Nacht Mittag Nachmittag Vormittag Woche Wochen Wochenende Monat Monate Jahr Jahre
+Uhr Zeit Stunde Stunden Minute Minuten Sekunde Termin Treffen Besprechung Meeting Datum
+Montag Dienstag Mittwoch Donnerstag Freitag Samstag Sonntag
+Januar Februar März April Mai Juni Juli August September Oktober November Dezember
+Frühling Sommer Herbst Winter Wetter Regen Sonne Wind Schnee
+Mensch Menschen Leute Mann Männer Frau Frauen Kind Kinder Familie Mutter Vater Eltern Bruder Schwester Oma Opa
+Freund Freunde Freundin Kollege Kollegen Chef Lehrer Arzt Nachbar Herr Name Person
+Haus Wohnung Zimmer Küche Bad Garten Tür Fenster Tisch Stuhl Bett Auto Bus Bahn Zug Flugzeug Fahrrad Straße Weg
+Stadt Land Welt Deutschland Berlin München Hamburg Köln Frankfurt Stuttgart Österreich Schweiz Europa
+Arbeit Job Büro Firma Schule Universität Projekt Aufgabe Problem Lösung Frage Fragen Antwort Idee Plan Ergebnis
+Geld Euro Preis Kosten Rechnung Bank Konto Karte Zahlung
+Nachricht Nachrichten Anruf Telefon Handy Mail Foto Bild Video Film Musik Lied Buch Zeitung Spiel Fußball
+Urlaub Reise Ferien Hotel Flug Ticket Restaurant Essen Trinken Frühstück Mittagessen Abendessen Kaffee Tee
+Wasser Bier Wein Brot Fleisch Gemüse Obst Kuchen Pizza Hunger Durst
+Geburtstag Weihnachten Ostern Hochzeit Party Feier Geschenk Glück Spaß Freude Liebe Herz Leben Gesundheit
+Hilfe Dank Verständnis Interesse Information Informationen Daten Datei Seite Internet Programm App
+Nummer Adresse Platz Ort Ende Anfang Teil Seite Seiten Mitte Grund Weise Fall Art Sache Dinge
+Tag Tage Tagen Abends Morgens Nachts Mittags
+sagte fragen fragt fragte antworten antwortet denke denken denkt dachte glaube glauben meine meinen meinst
+finde finden findet fand brauche brauchen brauchst braucht gebe geben gab nehme nehmen nimmt nahm
+bringe bringen bringt brachte lasse lassen lässt ließ halte halten hält stehe stehen steht stand
+liege liegen liegt lag sitze sitzen sitzt setzen legen stellen suche suchen sucht arbeite arbeiten arbeitet
+lerne lernen spiele spielen spielt lese lesen liest schreibe schreiben schreibt schrieb höre hören hört
+rufe rufen anrufen warten warte wartet bleibe bleiben bleibt blieb fahre fahren fährt fuhr laufe laufen läuft
+schlafe schlafen schläft esse essen isst trinke trinkt kaufe kaufen kauft verkaufen bezahlen bezahle
+zeige zeigen zeigt helfe helfen hilft treffe treffen trifft sehe sehen siehst sieht sah gesehen
+verstehe verstehen verstehst versteht verstanden vergesse vergessen vergisst erinnere erinnern freue freuen freut
+mag magst mögen mochte liebe lieben hoffe hoffen wünsche wünschen lebe leben lebt wohne wohnen wohnt
+heiße heißt heißen beginne beginnen beginnt anfangen öffnen schließen schließe starten starte
+weiß weißt wissen wusste kenne kennen kennst kannte versuche versuchen versucht probiere probieren
+gemacht gesagt gegangen gekommen gewesen gehabt geworden gefunden genommen gegeben gebracht gelesen geschrieben
+gesehen gehört gespielt gearbeitet gekauft gelernt gefragt geantwortet gedacht gewusst gewollt gekonnt
+einen einem einer eines keine keinen keinem keiner keines diese diesen diesem dieser dieses jede jeden jedem
+jeder jedes manche manchen viele vielen wenige alle allen allem aller anderen andere anderer anderes
+erste ersten erster zweite zweiten dritte letzte letzten nächste nächsten nächster nächstes
+eins zwei drei vier fünf sechs sieben acht neun zehn elf zwölf zwanzig dreißig hundert tausend
+mal damit dafür dagegen dabei dazu davon danach davor darauf darüber darum deshalb deswegen trotzdem
+weil obwohl während bevor nachdem sobald bis seit ob dass sondern denn also nämlich außerdem zusammen
+allein bereits kaum fast ziemlich total echt wirklich natürlich sicher bestimmt wahrscheinlich hoffentlich
+zurück vorbei vorher nachher unten oben links rechts geradeaus draußen drinnen überall nirgends weg
+wegen gegen ohne durch für unter über zwischen neben hinter vor bei seit während außer innerhalb
+schnell langsam früh spät pünktlich fertig bereit müde krank gesund froh traurig glücklich wütend sauer
+teuer billig günstig frei besetzt offen geschlossen leer voll sauber dreckig laut leise ruhig
+heiß kalt warm kühl hell dunkel schwer leicht stark schwach dick dünn jung alt reich arm
+rot blau grün gelb schwarz weiß grau braun bunt
+nett freundlich höflich lustig witzig komisch seltsam merkwürdig interessant langweilig spannend
+Mist Ärger Stress Pause Ruhe Ordnung Chance Erfolg Fehler Recht Wahrheit
+Bahnhof Flughafen Haltestelle Supermarkt Geschäft Laden Markt Apotheke Krankenhaus Kirche Park Strand Berg See
+Meer Fluss Wald Natur Tier Hund Katze Vogel Pferd Fisch
+Kopf Auge Augen Ohr Ohren Mund Nase Hand Hände Arm Bein Fuß Füße Rücken Bauch Körper
+Hose Jacke Schuhe Hemd Kleid Mantel Mütze Tasche Brille Uhr Schlüssel Schirm
+Computer Laptop Tablet Bildschirm Tastatur Drucker Akku Ladekabel Passwort Konto Link Webseite
+Vorsicht Achtung Moment Augenblick Appetit Rutsch Besserung
+freundlichen Grüßen herzlichen herzliche liebe lieber geehrte Damen Herren zusammen
+Gutes Neues Frohe Fröhliche Schönes Schönen Gute Guten Neue Neuen Große Großen Kleine Kleinen Alte Alten
+Lange Langen Kurze Kurzen Beste Besten Erste Ersten Zweite Letzte Letzten Nächste Nächsten Eine Einen
+Hause Beispiel Verfügung Feierabend Bescheid Kontakt Rückmeldung Einladung Zusage Absage Verspätung Erinnerung
+am zum zur man kein werde werden gehst kommst

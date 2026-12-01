@@ -1,0 +1,26 @@
+{
+  "color": [
+    { "name": "start_window_background", "value": "#000000" },
+    { "name": "page_bg", "value": "#0B0B0C" },
+    { "name": "card_bg", "value": "#B31F1F22" },
+    { "name": "panel_tint", "value": "#E6242424" },
+    { "name": "key_letter", "value": "#444444" },
+    { "name": "key_letter_pressed", "value": "#626262" },
+    { "name": "key_function", "value": "#444444" },
+    { "name": "key_function_pressed", "value": "#626262" },
+    { "name": "key_shift_on", "value": "#F2F2F2" },
+    { "name": "key_shift_on_glyph", "value": "#1C1C1E" },
+    { "name": "key_label", "value": "#FFFFFF" },
+    { "name": "accent_ios", "value": "#007BFD" },
+    { "name": "key_edge", "value": "#00FFFFFF" },
+    { "name": "preview_bg", "value": "#6B6B6D" },
+    { "name": "popup_bg", "value": "#F2333335" },
+    { "name": "bar_divider", "value": "#26FFFFFF" },
+    { "name": "bar_field_pressed", "value": "#1FFFFFFF" },
+    { "name": "chip_bg", "value": "#1FFFFFFF" },
+    { "name": "panel_base", "value": "#242424" },
+    { "name": "key_edge_strong", "value": "#47FFFFFF" },
+    { "name": "danger", "value": "#FF6B63" },
+    { "name": "tab_mask", "value": "#66000000" }
+  ]
+}

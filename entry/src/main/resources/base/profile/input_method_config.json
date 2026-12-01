@@ -1,0 +1,18 @@
+{
+  "subtypes": [
+    {
+      "icon": "$media:ic_subtype",
+      "id": "de_DE",
+      "label": "$string:subtype_de",
+      "locale": "de_DE",
+      "mode": "lower"
+    },
+    {
+      "icon": "$media:ic_subtype",
+      "id": "en_US",
+      "label": "$string:subtype_en",
+      "locale": "en_US",
+      "mode": "lower"
+    }
+  ]
+}

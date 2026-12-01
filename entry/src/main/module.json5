@@ -1,0 +1,80 @@
+{
+  "module": {
+    "name": "entry",
+    "type": "entry",
+    "description": "$string:module_desc",
+    "mainElement": "IntroAbility",
+    "deviceTypes": [
+      "phone",
+      "tablet"
+    ],
+    "deliveryWithInstall": true,
+    "installationFree": false,
+    "pages": "$profile:main_pages",
+    "abilities": [
+      {
+        "name": "IntroAbility",
+        "srcEntry": "./ets/introability/IntroAbility.ets",
+        "description": "$string:intro_ability_desc",
+        "icon": "$media:layered_image",
+        "label": "$string:intro_ability_label",
+        "startWindowIcon": "$media:ic_subtype",
+        "startWindowBackground": "$color:start_window_background",
+        "exported": true,
+        "skills": [
+          {
+            "entities": [
+              "entity.system.home"
+            ],
+            "actions": [
+              "action.system.home"
+            ]
+          }
+        ]
+      }
+    ],
+    "extensionAbilities": [
+      {
+        "name": "KeyboardService",
+        "srcEntry": "./ets/keyboard/KeyboardService.ets",
+        "type": "inputMethod",
+        "exported": true,
+        "description": "$string:keyboard_desc",
+        "label": "$string:keyboard_label",
+        "icon": "$media:layered_image",
+        "metadata": [
+          {
+            "name": "ohos.extension.input_method",
+            "resource": "$profile:input_method_config"
+          }
+        ]
+      }
+    ],
+    "requestPermissions": [
+      {
+        "name": "ohos.permission.VIBRATE",
+        "reason": "$string:vibrate_reason",
+        "usedScene": {
+          "abilities": [
+            "KeyboardService"
+          ],
+          "when": "inuse"
+        }
+      },
+      {
+        "name": "ohos.permission.READ_PASTEBOARD",
+        "reason": "$string:pasteboard_reason",
+        "usedScene": {
+          "abilities": [
+            "KeyboardService",
+            "IntroAbility"
+          ],
+          "when": "always"
+        }
+      }
+      // Teil 37: ohos.permission.RECEIVE_SMS (Versuch aus Teil 35) steht nicht mehr hier. Das Recht gehört zu den ACL-Rechten, die
+      // das automatisch erzeugte Debug-Zertifikat nicht trägt: Die Installation scheitert mit Fehler 9568289 („install failed due
+      // to grant request permissions failed“). Der Code in keyboard/sms/ bleibt, ist aber über SMS_TRIAL abgeschaltet.
+    ]
+  }
+}

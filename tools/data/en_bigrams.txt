@@ -1,0 +1,50 @@
+# PLACEHOLDER DATA – typical next words compiled by hand (order = likelihood).
+# Format: "previous: next1 next2 ..." ; "^" stands for the start of a sentence.
+^: I The It We Thanks Hello Hi Yes No What How When Can Do Please Good Hey Sorry Thank
+good: morning evening night afternoon luck job idea news day
+thank: you
+thanks: for a so
+see: you
+you: are can have will know want need should too
+i: am have will think can would don't just love want need
+i'm: not sorry going so
+it: is was will would
+it's: a not good time
+the: same best first next other only way
+in: the a my your
+on: the my your a
+at: the home work least
+to: be the do see get have go make
+of: the course my
+for: the you a me your
+with: you me the a
+have: a to been the you
+has: been a to
+will: be you do
+can: you i be we
+could: you be
+would: be you like
+do: you not it
+don't: know worry have
+let: me us you
+let's: go meet talk see
+how: are about much is
+are: you we they
+what: is are do time
+talk: to later soon
+call: me you
+sorry: for about
+looking: forward
+forward: to
+as: soon well
+soon: as
+best: regards wishes
+kind: regards
+dear: sir
+happy: birthday new
+merry: christmas
+new: year
+a: lot bit few little good great
+lot: of
+sounds: good great
+no: problem worries

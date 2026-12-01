@@ -1,0 +1,48 @@
+# PLACEHOLDER DATA – compiled by hand, not real corpus statistics.
+# The order roughly follows frequency; counts are derived from the rank (Zipf).
+# For real data see tools/README.md (Leipzig Corpora Collection, CC BY).
+the I you to a and of it in is that for on was with be my have not are this but we as at he they so me your do
+just what all if can will there about get one out up like from no or when would how now go know think see
+her she his him them then than who which their our us more some any been has had were am did does done
+want need make made take took give gave come came say said tell told ask asked look looked find found use
+work worked call called try tried feel felt leave left keep kept let put mean meant seem seemed help helped
+show showed play played run ran move moved live lived believe believed bring brought happen happened write wrote
+read sit sat stand stood hear heard talk talked turn turned start started wait waited love loved like liked
+good great nice fine well better best bad worse worst new old big small long short high low early late
+right wrong sure true real hard easy ready busy free open closed sorry happy sad glad tired sick fine okay ok
+yes no maybe please thanks thank hello hi hey bye goodbye welcome cheers sorry
+today tomorrow yesterday tonight morning evening afternoon night day days week weeks weekend month months year years
+time times minute minutes hour hours second seconds moment later soon again always never often sometimes already still
+here there where why because while before after during since until again once twice
+very really too much many more most less few little lot lots enough almost quite pretty maybe probably
+also even only just still yet already then than however though although actually basically exactly
+Monday Tuesday Wednesday Thursday Friday Saturday Sunday
+January February March April May June July August September October November December
+home house room kitchen bathroom door window table chair bed car bus train plane bike street road city town country
+world friend friends family mother father mom dad brother sister wife husband son daughter kid kids baby man woman
+people person guy girl boy boss team company office school work job meeting project problem question answer idea
+plan thing things way part place point case fact number name word words story life money price cost bill bank card
+phone message messages call email mail text picture photo video movie music song book game party dinner lunch
+breakfast coffee tea water beer wine food pizza birthday holiday trip flight hotel ticket weather rain sun
+something anything nothing everything someone anyone everyone nobody somebody somewhere anywhere nowhere everywhere
+these those each every both either neither other another such same different next last first second third
+three four five six seven eight nine ten hundred thousand million
+could should might must may shall cannot can't won't don't didn't doesn't isn't aren't wasn't weren't haven't hasn't
+I'm I'll I've I'd you're you'll you've you'd he's she's it's that's there's here's what's who's let's we're we'll we've
+they're they'll they've couldn't shouldn't wouldn't
+about above across against along among around behind below beside between beyond down inside into near off onto
+outside over past through throughout toward under upon within without
+good morning evening night afternoon luck job idea news day
+Thanks Sorry Please Hello Hi Hey Yes No Good Great Best Kind Regards Dear Sir Madam Thank
+see you soon later tomorrow tonight there then
+Hope Wish Congratulations Welcome Happy Merry Christmas Easter Birthday
+meet meeting dinner lunch ready late early busy free available
+send sent receive received check checked open opened close closed save saved delete deleted
+buy bought pay paid sell sold order ordered book booked cancel cancelled change changed
+eat ate drink drank sleep slept walk walked drive drove fly flew visit visited
+love hate enjoy enjoyed miss missed remember forgot forget wish hope hoped
+agree agreed understand understood learn learned teach taught
+easy hard difficult simple clear quick slow fast quickly slowly
+Tom John Mary Anna David Sarah Michael Emma
+London Berlin Paris New York America Germany England France Europe
+going least course worry looking forward wishes bit sounds worries

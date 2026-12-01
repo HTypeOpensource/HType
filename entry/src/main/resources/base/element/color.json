@@ -1,0 +1,26 @@
+{
+  "color": [
+    { "name": "start_window_background", "value": "#F1F3F5" },
+    { "name": "page_bg", "value": "#F1F3F5" },
+    { "name": "card_bg", "value": "#B3FFFFFF" },
+    { "name": "panel_tint", "value": "#E6E2E3E8" },
+    { "name": "key_letter", "value": "#FFFFFF" },
+    { "name": "key_letter_pressed", "value": "#D3D5DB" },
+    { "name": "key_function", "value": "#FFFFFF" },
+    { "name": "key_function_pressed", "value": "#D3D5DB" },
+    { "name": "key_shift_on", "value": "#FFFFFF" },
+    { "name": "key_shift_on_glyph", "value": "#000000" },
+    { "name": "key_label", "value": "#000000" },
+    { "name": "accent_ios", "value": "#017AFF" },
+    { "name": "key_edge", "value": "#12000000" },
+    { "name": "preview_bg", "value": "#FFFFFF" },
+    { "name": "popup_bg", "value": "#F2FFFFFF" },
+    { "name": "bar_divider", "value": "#1F000000" },
+    { "name": "bar_field_pressed", "value": "#14000000" },
+    { "name": "chip_bg", "value": "#14000000" },
+    { "name": "panel_base", "value": "#E2E3E8" },
+    { "name": "key_edge_strong", "value": "#38000000" },
+    { "name": "danger", "value": "#C62828" },
+    { "name": "tab_mask", "value": "#66F1F3F5" }
+  ]
+}

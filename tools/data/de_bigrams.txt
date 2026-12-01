@@ -1,0 +1,73 @@
+# PLATZHALTERDATEN – typische Folgewörter, von Hand zusammengestellt (Reihenfolge = Wahrscheinlichkeit).
+# Format: "vorher: nachher1 nachher2 ..." ; "^" steht für den Satzanfang.
+^: Ich Das Die Der Es Wir Hallo Guten Danke Ja Nein Was Wie Kannst Hast Bitte Heute Wann Wo Dann Aber Und
+guten: Morgen Tag Abend Appetit Rutsch Flug
+gute: Nacht Besserung Reise Idee Zeit
+schönen: Tag Abend Urlaub Gruß Wochenende
+schönes: Wochenende Leben
+vielen: Dank Grüße
+viele: Grüße Dank Leute
+liebe: Grüße Freunde Familie
+mit: freundlichen dir mir dem der einem meiner uns euch ihnen
+freundlichen: Grüßen
+herzlichen: Glückwunsch Dank Gruß
+herzliche: Grüße
+alles: Gute Klar Liebe Ordnung gut
+bis: bald morgen später heute Montag gleich dann
+wie: geht viel spät lange war ist du
+geht: es dir mir ihr das nicht
+ich: bin habe will kann muss möchte werde würde mag brauche weiß glaube denke komme
+du: bist hast kannst willst musst machst weißt gehst
+wir: sind haben können müssen wollen machen treffen werden
+er: ist hat kann will muss
+sie: ist hat sind haben kann will
+es: ist war geht gibt wird kann
+das: ist war hat kann geht sind
+ist: das es ein nicht gut so doch
+nicht: so mehr nur ganz mal wirklich viel
+kann: ich man das es nicht
+kannst: du mir uns
+habe: ich keine ein das gerade noch schon
+hast: du
+bin: ich auch gleich gerade schon noch
+eine: Frage Nachricht Idee Stunde Minute Woche Zeit
+einen: Moment Tag Termin Fehler Plan Augenblick
+noch: nicht mal ein einen etwas nichts immer
+auf: dem der den dich mich uns jeden einen
+in: der den die einer einem Berlin München Hamburg Köln
+im: Moment Büro Auto Urlaub Haus Garten Zug Bett
+am: Montag Dienstag Mittwoch Donnerstag Freitag Samstag Sonntag Wochenende Morgen Abend
+um: wie die den dich uns einen
+zum: Beispiel Glück Geburtstag Essen Bahnhof Flughafen Arzt Teil
+zur: Arbeit Schule Zeit Verfügung
+für: dich mich uns die den das heute morgen
+von: dir mir uns der dem den
+bei: mir dir uns der dem Arbeit
+nach: Hause dem der dir Feierabend
+zu: Hause dir mir dem der spät viel
+und: dann du ich wir die der das
+oder: nicht so was wie
+aber: ich das es nicht du wir
+wenn: du ich es das man
+dass: du ich es wir
+weil: ich es du
+was: machst ist willst für denn
+wo: bist ist
+wann: kommst kannst bist
+danke: dir schön sehr euch dass für
+bitte: sehr schön
+hallo: zusammen
+frohe: Weihnachten Ostern
+fröhliche: Weihnachten
+sehr: gut gern gerne schön viel geehrte
+geehrte: Damen
+damen: und
+heute: Abend Morgen Nachmittag Nacht noch schon
+morgen: früh Abend Mittag Nachmittag
+letzte: Woche Nacht Mal
+nächste: Woche Mal
+nächsten: Montag Dienstag Woche Monat Tag
+diese: Woche Nacht Frage
+dieser: Tag Woche
+kein: Problem Grund Fehler
+keine: Zeit Frage
